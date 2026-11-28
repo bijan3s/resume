@@ -33,7 +33,7 @@ export const ExperienceSection: React.FC = () => {
       <SectionHeader
         badge="Track Record"
         title="Professional Experience"
-        subtitle="3+ years of full-stack and frontend engineering across cybersecurity products, real-time control panels, SaaS systems, and mobile applications."
+        subtitle="3+ years of production engineering, now shipping whole products solo with Claude Code: real-time systems, voice, mobile, and cybersecurity platforms."
       />
 
       <Stack spacing={3.5}>
@@ -57,7 +57,11 @@ export const ExperienceSection: React.FC = () => {
                     {item.role}
                   </Typography>
 
-                  <Stack direction="row" spacing={1.5} sx={{ gap: 1, alignItems: 'center', flexWrap: 'wrap' }}>
+                  <Stack
+                    direction="row"
+                    spacing={1.5}
+                    sx={{ gap: 1, alignItems: 'center', flexWrap: 'wrap' }}
+                  >
                     <Stack direction="row" spacing={0.5} sx={{ alignItems: 'center' }}>
                       <BusinessIcon sx={{ fontSize: '1rem', color: theme.palette.primary.main }} />
                       <Typography
@@ -98,16 +102,28 @@ export const ExperienceSection: React.FC = () => {
                     sx={{ alignItems: { xs: 'flex-start', sm: 'flex-end' } }}
                   >
                     <Stack direction="row" spacing={0.5} sx={{ alignItems: 'center' }}>
-                      <CalendarTodayIcon sx={{ fontSize: '0.85rem', color: theme.palette.text.secondary }} />
-                      <Typography variant="body2" sx={{ fontWeight: 600, color: theme.palette.text.primary }}>
+                      <CalendarTodayIcon
+                        sx={{ fontSize: '0.85rem', color: theme.palette.text.secondary }}
+                      />
+                      <Typography
+                        variant="body2"
+                        sx={{ fontWeight: 600, color: theme.palette.text.primary }}
+                      >
                         {item.startDate} – {item.endDate}
                       </Typography>
                     </Stack>
 
                     <Stack direction="row" spacing={0.5} sx={{ alignItems: 'center' }}>
-                      <LocationOnIcon sx={{ fontSize: '0.85rem', color: theme.palette.text.secondary }} />
-                      <Typography variant="caption" sx={{ color: theme.palette.text.secondary, fontWeight: 500 }}>
-                        {item.location === item.workMode ? item.location : `${item.location} (${item.workMode})`}
+                      <LocationOnIcon
+                        sx={{ fontSize: '0.85rem', color: theme.palette.text.secondary }}
+                      />
+                      <Typography
+                        variant="caption"
+                        sx={{ color: theme.palette.text.secondary, fontWeight: 500 }}
+                      >
+                        {item.location === item.workMode
+                          ? item.location
+                          : `${item.location} (${item.workMode})`}
                       </Typography>
                     </Stack>
                   </Stack>
@@ -127,7 +143,10 @@ export const ExperienceSection: React.FC = () => {
               </Typography>
 
               {/* Responsibilities & Achievements */}
-              <Typography variant="subtitle2" sx={{ fontWeight: 700, mb: 1.5, color: theme.palette.text.primary }}>
+              <Typography
+                variant="subtitle2"
+                sx={{ fontWeight: 700, mb: 1.5, color: theme.palette.text.primary }}
+              >
                 Key Engineering Contributions:
               </Typography>
               <Box component="ul" sx={{ pl: 2.5, m: 0, mb: 3 }}>
@@ -169,7 +188,15 @@ export const ExperienceSection: React.FC = () => {
               )}
 
               {/* Technology Stack Chips */}
-              <Typography variant="caption" sx={{ fontWeight: 700, display: 'block', mb: 1, color: theme.palette.text.secondary }}>
+              <Typography
+                variant="caption"
+                sx={{
+                  fontWeight: 700,
+                  display: 'block',
+                  mb: 1,
+                  color: theme.palette.text.secondary,
+                }}
+              >
                 Technologies Used:
               </Typography>
               <Stack direction="row" spacing={1} sx={{ gap: 0.8, flexWrap: 'wrap' }}>

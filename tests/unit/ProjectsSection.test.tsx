@@ -14,7 +14,7 @@ describe('ProjectsSection component', () => {
   it('renders all four case studies', () => {
     renderProjects();
     expect(screen.getByText('AMNET Zero-Trust Network Platform')).toBeInTheDocument();
-    expect(screen.getByText('Real-Time Multiplayer Mafia Game')).toBeInTheDocument();
+    expect(screen.getByText('NightCrawler: Live Multiplayer Voice Game')).toBeInTheDocument();
     expect(screen.getByText('react-highlight-within')).toBeInTheDocument();
     expect(screen.getByText('Faraz SMS Panel')).toBeInTheDocument();
   });

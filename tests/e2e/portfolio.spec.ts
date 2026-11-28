@@ -5,12 +5,12 @@ test.describe('Portfolio E2E Tests', () => {
   test('homepage loads with correct title and primary sections', async ({ page }) => {
     await page.goto('/');
     await expect(page).toHaveTitle(
-      new RegExp(`${profileData.name} — Full-Stack TypeScript Engineer`, 'i')
+      new RegExp(`${profileData.name} — AI-Accelerated Full-Stack Engineer`, 'i')
     );
 
     // Verify main section headings
     await expect(
-      page.getByRole('heading', { name: 'Full-Stack TypeScript Engineer', level: 1 })
+      page.getByRole('heading', { name: 'AI-Accelerated Full-Stack Engineer', level: 1 })
     ).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Professional Experience' })).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Featured Projects' })).toBeVisible();

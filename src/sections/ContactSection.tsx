@@ -3,6 +3,7 @@ import EmailIcon from '@mui/icons-material/Email';
 import GitHubIcon from '@mui/icons-material/GitHub';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import LocationOnIcon from '@mui/icons-material/LocationOn';
+import PhoneIcon from '@mui/icons-material/Phone';
 import { Box, Button, Card, CardContent, Grid, Stack, Typography, useTheme } from '@mui/material';
 import React from 'react';
 import { SectionHeader } from '../components/SectionHeader';
@@ -16,7 +17,7 @@ export const ContactSection: React.FC = () => {
       <SectionHeader
         badge="Contact & Connect"
         title="Let's Build Something Great"
-        subtitle="Open to engineering positions, technical contracts, and architectural collaborations."
+        subtitle="Hire me on Upwork or Contra, or reach out directly. Rate: $25–30/hour."
       />
 
       <Grid container spacing={3}>
@@ -106,12 +107,26 @@ export const ContactSection: React.FC = () => {
                 </Typography>
               </Stack>
 
+              {profileData.phone && (
+                <Stack direction="row" spacing={1} sx={{ mb: 2, alignItems: 'center' }}>
+                  <PhoneIcon color="primary" />
+                  <Typography
+                    variant="body1"
+                    component="a"
+                    href={`tel:${profileData.phone.replace(/\s/g, '')}`}
+                    sx={{ fontWeight: 700, color: 'inherit', textDecoration: 'none' }}
+                  >
+                    {profileData.phone}
+                  </Typography>
+                </Stack>
+              )}
+
               <Typography
                 variant="body2"
                 sx={{ color: theme.palette.text.secondary, lineHeight: 1.8 }}
               >
-                Specializing in Full-Stack TypeScript development, React & Node.js web platforms,
-                zero-trust network dashboards, and automated UI testing.
+                I use Claude Code to turn ideas into working, tested products fast: MVPs, real-time
+                apps, mobile clients, backends, dashboards, and automation. Fixed-scope or hourly.
               </Typography>
             </CardContent>
           </Card>

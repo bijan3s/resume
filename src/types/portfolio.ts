@@ -10,7 +10,7 @@ export interface Profile {
   resumeUrl: string;
   profileImage?: string;
   location: string;
-  openToRelocation: boolean;
+  availability: string;
   proofPoints: string[];
 }
 

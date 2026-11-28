@@ -12,12 +12,12 @@ describe('Sidebar component', () => {
       </ThemeProvider>
     );
 
-  it('renders profile name, title, location, and relocation status', () => {
+  it('renders profile name, title, location, and freelance availability', () => {
     renderSidebar();
     expect(screen.getByText(profileData.name)).toBeInTheDocument();
     expect(screen.getByText(profileData.headlineTitle)).toBeInTheDocument();
     expect(screen.getByText(profileData.location)).toBeInTheDocument();
-    expect(screen.getByText('Open to Relocation')).toBeInTheDocument();
+    expect(screen.getByText('Available for freelance · $25–30/hr')).toBeInTheDocument();
   });
 
   it('renders View / Download Résumé button', () => {

@@ -1,15 +1,15 @@
 import { Chip, Divider, Stack, Typography } from '@mui/material';
 
 const skills = [
-  'React',
+  'Claude Code',
+  'AI Agents',
+  'MVPs',
   'TypeScript',
-  'Next.js',
-  'Node.js',
   'NestJS',
+  'Kotlin',
+  'Real-Time',
+  'Voice',
   'Playwright',
-  'Monitoring',
-  'Grafana',
-  'NATS',
 ];
 
 export const SidebarSkills = () => (

@@ -35,7 +35,7 @@ export const ProjectsSection: React.FC = () => {
       <SectionHeader
         badge="Case Studies"
         title="Featured Projects"
-        subtitle="Key technical projects spanning cybersecurity products, real-time applications, open-source packages, and operational tools."
+        subtitle="Real products I built and shipped, led by a live multiplayer voice game delivered solo with Claude Code."
       />
 
       <Stack spacing={4}>
@@ -50,20 +50,48 @@ export const ProjectsSection: React.FC = () => {
             <CardContent sx={{ p: { xs: 3, sm: 4, md: 4 } }}>
               {/* Header Title Row */}
               <Box sx={{ mb: 2 }}>
-                <Stack direction="row" spacing={1} sx={{ gap: 1, mb: 1, alignItems: 'center', flexWrap: 'wrap' }}>
-                  <Typography variant="caption" sx={{ fontFamily: "'JetBrains Mono', monospace", color: theme.palette.primary.main, fontWeight: 700 }}>
+                <Stack
+                  direction="row"
+                  spacing={1}
+                  sx={{ gap: 1, mb: 1, alignItems: 'center', flexWrap: 'wrap' }}
+                >
+                  <Typography
+                    variant="caption"
+                    sx={{
+                      fontFamily: "'JetBrains Mono', monospace",
+                      color: theme.palette.primary.main,
+                      fontWeight: 700,
+                    }}
+                  >
                     CASE STUDY 0{index + 1}
                   </Typography>
                   {project.status && (
-                    <Chip label={project.status} size="small" color="secondary" variant="outlined" sx={{ fontWeight: 600 }} />
+                    <Chip
+                      label={project.status}
+                      size="small"
+                      color="secondary"
+                      variant="outlined"
+                      sx={{ fontWeight: 600 }}
+                    />
                   )}
                 </Stack>
 
-                <Typography variant="h3" component="h3" sx={{ fontSize: { xs: '1.45rem', sm: '1.75rem', md: '1.95rem' }, fontWeight: 800, mb: 0.5 }}>
+                <Typography
+                  variant="h3"
+                  component="h3"
+                  sx={{
+                    fontSize: { xs: '1.45rem', sm: '1.75rem', md: '1.95rem' },
+                    fontWeight: 800,
+                    mb: 0.5,
+                  }}
+                >
                   {project.title}
                 </Typography>
 
-                <Typography variant="subtitle1" sx={{ color: theme.palette.primary.main, fontWeight: 600, fontSize: '0.95rem' }}>
+                <Typography
+                  variant="subtitle1"
+                  sx={{ color: theme.palette.primary.main, fontWeight: 600, fontSize: '0.95rem' }}
+                >
                   {project.subtitle}
                 </Typography>
               </Box>
@@ -75,20 +103,32 @@ export const ProjectsSection: React.FC = () => {
                 <Grid size={{ xs: 12, lg: project.media || project.hasInteractiveDemo ? 7 : 12 }}>
                   {/* What the Project Does & Done */}
                   <Box sx={{ mb: 2 }}>
-                    <Typography variant="subtitle2" sx={{ fontWeight: 700, color: theme.palette.text.primary, mb: 0.5 }}>
+                    <Typography
+                      variant="subtitle2"
+                      sx={{ fontWeight: 700, color: theme.palette.text.primary, mb: 0.5 }}
+                    >
                       What it Does &amp; Done:
                     </Typography>
-                    <Typography variant="body2" sx={{ color: theme.palette.text.secondary, mb: 2, lineHeight: 1.7 }}>
+                    <Typography
+                      variant="body2"
+                      sx={{ color: theme.palette.text.secondary, mb: 2, lineHeight: 1.7 }}
+                    >
                       {project.context}
                     </Typography>
                   </Box>
 
                   {/* My Role */}
                   <Box sx={{ mb: 2 }}>
-                    <Typography variant="subtitle2" sx={{ fontWeight: 700, color: theme.palette.text.primary, mb: 0.5 }}>
+                    <Typography
+                      variant="subtitle2"
+                      sx={{ fontWeight: 700, color: theme.palette.text.primary, mb: 0.5 }}
+                    >
                       My Role:
                     </Typography>
-                    <Typography variant="body2" sx={{ color: theme.palette.text.primary, fontWeight: 600, mb: 2 }}>
+                    <Typography
+                      variant="body2"
+                      sx={{ color: theme.palette.text.primary, fontWeight: 600, mb: 2 }}
+                    >
                       {project.role}
                     </Typography>
                   </Box>
@@ -118,7 +158,15 @@ export const ProjectsSection: React.FC = () => {
 
                   {/* Tech Stack */}
                   <Box sx={{ mb: 2.5 }}>
-                    <Typography variant="caption" sx={{ fontWeight: 700, display: 'block', mb: 1, color: theme.palette.text.secondary }}>
+                    <Typography
+                      variant="caption"
+                      sx={{
+                        fontWeight: 700,
+                        display: 'block',
+                        mb: 1,
+                        color: theme.palette.text.secondary,
+                      }}
+                    >
                       Tech Stack:
                     </Typography>
                     <Stack direction="row" spacing={1} sx={{ gap: 0.8, flexWrap: 'wrap' }}>
