@@ -85,8 +85,8 @@ export const profileData: Profile = {
   email: 'your.email@example.com',
   linkedInUrl: 'https://linkedin.com/in/yourprofile',
   githubUrl: 'https://github.com/yourusername',
-  location: 'Neyshabur, Iran',
-  openToRelocation: true,
+  location: 'London, United Kingdom',
+  availability: 'Available for freelance · $25–30/hr',
   // ...
 };
 ```

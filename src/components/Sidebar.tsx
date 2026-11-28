@@ -50,26 +50,24 @@ export const Sidebar: React.FC = () => {
       >
         <SidebarIdentity />
 
-        {/* Open to Relocation Chip */}
-        {profileData.openToRelocation && (
-          <Chip
-            icon={
-              <FlightTakeoffIcon
-                sx={{ fontSize: '0.85rem !important', color: '#818cf8 !important' }}
-              />
-            }
-            label="Open to Relocation"
-            size="small"
-            sx={{
-              fontWeight: 700,
-              fontSize: '0.75rem',
-              mb: 2.5,
-              backgroundColor: 'rgba(129, 140, 248, 0.12)',
-              color: '#818cf8',
-              border: '1px solid rgba(129, 140, 248, 0.3)',
-            }}
-          />
-        )}
+        {/* Availability Chip */}
+        <Chip
+          icon={
+            <FlightTakeoffIcon
+              sx={{ fontSize: '0.85rem !important', color: '#818cf8 !important' }}
+            />
+          }
+          label={profileData.availability}
+          size="small"
+          sx={{
+            fontWeight: 700,
+            fontSize: '0.75rem',
+            mb: 2.5,
+            backgroundColor: 'rgba(129, 140, 248, 0.12)',
+            color: '#818cf8',
+            border: '1px solid rgba(129, 140, 248, 0.3)',
+          }}
+        />
 
         {/* Social & Contact Actions */}
         <Stack

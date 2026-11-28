@@ -50,7 +50,11 @@ async function generatePdf() {
     await Promise.all(images.map((image) => image.decode()));
   });
 
-  const fullHeight = await page.evaluate(() => document.documentElement.scrollHeight);
+  // scrollHeight rounds down; the body is fractionally taller (e.g. 8496.28px), and that
+  // sliver spills onto a blank second page. Round the real height up instead.
+  const fullHeight = await page.evaluate(() =>
+    Math.ceil(document.body.getBoundingClientRect().height)
+  );
   console.log(`Document scroll height: ${fullHeight}px`);
 
   const publicDir = path.resolve(__dirname, '../public');

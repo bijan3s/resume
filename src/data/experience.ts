@@ -2,24 +2,52 @@ import { Experience } from '../types/portfolio';
 
 export const experienceData: Experience[] = [
   {
+    id: 'nightcrawler',
+    company: 'NightCrawler (own product)',
+    role: 'Founder & Solo Engineer, built with Claude Code',
+    startDate: 'March 2025',
+    endDate: 'Present',
+    location: 'London, UK',
+    workMode: 'Remote',
+    description:
+      'Designed, built, and launched NightCrawler, a live online Mafia game with real-time voice, as a one-person team using Claude Code across four codebases.',
+    achievements: [
+      'Shipped an Android app (Kotlin, Jetpack Compose), a NestJS + Socket.IO game server with mediasoup voice, and a React admin panel, all live in production.',
+      'Ran Claude Code as a parallel engineering team: per-repo CLAUDE.md rules, custom skills, subagents, and isolated git worktrees, landing 3,000+ commits through reviewed PRs.',
+      'Built a bot-fleet test controller that drives real Android devices and emulators through full game scenarios, so every change is tested end-to-end.',
+      'Kept the wire contract in one place and generated the Kotlin client from it, so the AI-written code on each side stays in sync.',
+    ],
+    technologies: [
+      'Claude Code',
+      'Kotlin',
+      'Jetpack Compose',
+      'NestJS',
+      'Socket.IO',
+      'mediasoup',
+      'MongoDB',
+      'Redis',
+      'React',
+    ],
+    companyUrl: 'https://mafia-nightcrawler.cam',
+  },
+  {
     id: 'amnesh',
     company: 'Amnesh',
-    role: 'Frontend & Monitoring Engineer',
+    role: 'Software Engineer, Real-Time Monitoring',
     startDate: 'December 2024',
     endDate: 'Present',
-    location: 'Neyshabur, Iran',
-    workMode: 'Development Site',
+    location: 'Remote',
+    workMode: 'Remote',
     description:
       'Amnesh develops enterprise cybersecurity platforms including AMNET, a zero-trust networking platform (amnet.ir), enterprise security routers, and Mobile Device Management (MDM) solutions.',
     achievements: [
-      'Architected the AMNET zero-trust monitoring control panel using React and Material UI.',
-      'Engineered WebGL network visualizations supporting ~10,000 devices.',
-      'Integrated NATS and JetStream for low-latency state streams and remote device command dispatches.',
+      'Integrated NATS and JetStream for low-latency state streams and remote device command dispatch.',
+      'Built the AMNET zero-trust monitoring control panel, including WebGL network maps for ~10,000 devices.',
       'Built observability and test automation pipelines with Grafana, VictoriaMetrics, VictoriaLogs, ClickHouse, Vector, Docker, and Playwright.',
+      'Used Claude Code to speed up delivery of features, test suites, and pipeline tooling.',
     ],
     technologies: [
-      'React',
-      'Material UI',
+      'Claude Code',
       'NATS',
       'JetStream',
       'Grafana',
@@ -28,7 +56,7 @@ export const experienceData: Experience[] = [
       'Vector',
       'Docker',
       'Playwright',
-      'Jest',
+      'React',
     ],
     companyUrl: 'https://amnesh.ir',
     publicNotes: 'Note: Enterprise control panels require organizational credentials.',
@@ -44,7 +72,7 @@ export const experienceData: Experience[] = [
     description:
       'Delivered frontend, mobile, backend, real-time, and testing solutions across client projects.',
     achievements: [
-      'Built web & mobile applications using React, Next.js, React Native, TypeScript, and Express/NestJS backend APIs.',
+      'Built web and mobile applications with NestJS/Express backends, React Native, React, and Next.js.',
       'Implemented low-latency audio streaming using Mediasoup, Redis, PostgreSQL, and MongoDB database services.',
       'Constructed Docker-based testing pipelines using Playwright, custom bot scripts, and physical test devices.',
       'Configured observability pipelines with Grafana, Vector, VictoriaMetrics, and VictoriaLogs.',

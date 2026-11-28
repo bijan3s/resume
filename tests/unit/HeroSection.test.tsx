@@ -13,15 +13,16 @@ describe('HeroSection component', () => {
 
   it('renders primary positioning headline', () => {
     renderHero();
-    expect(screen.getByText('Full-Stack TypeScript Engineer')).toBeInTheDocument();
+    expect(screen.getByText('AI-Accelerated Full-Stack Engineer')).toBeInTheDocument();
   });
 
   it('renders core skills proof points', () => {
     renderHero();
-    expect(screen.getByText('React, Next.js & React Native')).toBeInTheDocument();
-    expect(screen.getByText('Real-Time Systems & Automated Testing')).toBeInTheDocument();
-    expect(screen.getByText('Node.js & NestJS')).toBeInTheDocument();
-    expect(screen.getByText('3+ Years of Experience')).toBeInTheDocument();
+    expect(
+      screen.getByText('Claude Code power user: agents, skills, hooks & MCP')
+    ).toBeInTheDocument();
+    expect(screen.getByText('Live product: NightCrawler voice game')).toBeInTheDocument();
+    expect(screen.getByText('Freelance rate: $25–30/hour')).toBeInTheDocument();
   });
 
   it('renders View Projects and Download Résumé buttons', () => {
